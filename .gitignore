@@ -1,0 +1,14 @@
+# Dependency folders (Ye GitHub par nahi jaana chahiye)
+backend/node_modules/
+frontend/node_modules/
+
+# Environment variables (Sensitive keys - Leak nahi honi chahiye)
+backend/.env
+
+# Production build folders (Frontend ka build mesh)
+frontend/dist/
+frontend/build/
+
+# IDE aur System files
+.DS_Store
+.vscode/

@@ -1,0 +1,51 @@
+.today-graph-container {
+  padding: 2rem;
+  margin-top: 1.5rem;
+  margin-bottom: 2rem;
+  overflow: hidden;
+}
+
+.graph-title {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 1.5rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.graph-wrapper {
+  width: 100%;
+}
+
+.custom-tooltip {
+  background: var(--card-bg) !important;
+  border: 1px solid var(--glass-border) !important;
+  padding: 10px 15px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
+
+.custom-tooltip .time {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.custom-tooltip .temp {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #facc15;
+  margin-bottom: 2px;
+}
+
+.custom-tooltip .condition {
+  font-size: 0.9rem;
+  color: var(--text-primary);
+  text-transform: capitalize;
+}
+
+/* Light theme overrides */
+[data-theme="light"] .custom-tooltip .temp {
+  color: #eab308;
+}
